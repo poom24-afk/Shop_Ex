@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password": "123456",
+      "name": "เจ้าของร้าน",
+      "role": "owner"
+    },
+    {
+      "username": "staff",
+      "password": "shop2026",
+      "name": "พนักงาน",
+      "role": "staff"
+    },
+    {
+      "username": "customer",
+      "password": "customer123",
+      "name": "ลูกค้า",
+      "role": "customer"
+    }
+  ],
+  "security": {
+    "maxAttempts": 5,
+    "lockoutMinutes": 5
+  }
+}
